@@ -34,12 +34,12 @@ SCHEMA = pa.DataFrameSchema(
 
 
 @pytest.mark.data
-def train_schema(sample_train):
+def test_train_dataset_schema(sample_train):
     SCHEMA.validate(sample_train)
 
 
 @pytest.mark.data
-def test_schema(sample_test):
+def test_test_dataset_schema(sample_test):
     SCHEMA.validate(sample_test)
 
 
